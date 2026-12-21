@@ -4,7 +4,7 @@ lazy val scalikejdbcVersion = "4.3.5"
 lazy val defaultPlayVersion = play.core.PlayVersion.current
 
 // internal only
-lazy val h2Version = "2.5.252"
+lazy val h2Version = "2.6.260"
 lazy val postgresqlVersion = "42.7.15"
 
 lazy val commonSettings = Seq(
